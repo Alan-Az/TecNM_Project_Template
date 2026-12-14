@@ -41,6 +41,7 @@ El archivo **debe estar en la raíz del repositorio**. Compose lo monta de solo 
 El archivo incluido solo contiene comentarios; permite arrancar sin tablas de aplicación. **Cada equipo que cree un microservicio debe rellenarlo con su esquema o modificar el setup y Compose para usar su estrategia de inicialización.**
 
 - Definir tablas, relaciones, índices, restricciones y vistas propios; usar `snake_case`.
+- Incluir en toda tabla las columnas de auditoría y usar solo eliminación lógica, según [specs/database.spec.md](../specs/database.spec.md).
 - Mantener el SQL alineado con entidades y configuraciones de `backend/Data/`.
 - El template no carga semillas adicionales ni depende de tablas de negocio.
 - No aplica migraciones EF, `EnsureCreated` ni SQL adicional desde backend o script.

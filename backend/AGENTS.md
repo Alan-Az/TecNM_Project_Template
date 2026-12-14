@@ -25,6 +25,7 @@
 - Conservar `ConnectionStrings__DefaultConnection` fuera de Git.
 - `database.sql` en raíz pertenece al microservicio; mantenerlo alineado con entidades y estrategia de migraciones.
 - Base de datos en `snake_case`; identificadores, archivos y rutas en inglés.
+- Mapear en cada entidad las columnas de auditoría y aplicar eliminación lógica (`status = false`, `deleted_by`, `deleted_at`); no usar `Remove`, `RemoveRange` ni `ExecuteDelete`. Filtrar registros inactivos en consultas predeterminadas. Ver [auditoría y eliminación lógica](../specs/database.spec.md).
 - Textos dirigidos al usuario en español de México. No devolver excepciones crudas.
 
 ## Validación

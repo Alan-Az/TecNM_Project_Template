@@ -48,6 +48,7 @@ Proyecto Web Backend/
 - **Prevención de Doble Petición e Idempotencia:** Cualquier acción mutativa (POST, PUT, DELETE) debe garantizar unicidad de ejecución sin dobles peticiones. El backend debe protegerse contra transacciones duplicadas o llamadas concurrentes con el mismo propósito (idempotencia en endpoints críticos).
 - **DTOs Desacoplados:** Transferencia de datos mediante modelos dedicados por módulo, sin exponer entidades del ORM.
 - **Nomenclatura de Base de Datos (snake_case):** Todo objeto de persistencia nuevo en PostgreSQL (tablas, columnas, índices, constraints, vistas) usa `snake_case` en minúsculas, tanto en scripts `CREATE` como en el mapeo de EF Core, para mantener paridad entre código y BD.
+- **Auditoría y Eliminación Lógica:** Toda tabla incluye `created_by`, `created_at`, `updated_by`, `updated_at`, `deleted_by`, `deleted_at` y `status` (booleano, `true` = activo). La eliminación siempre es lógica; nunca se eliminan registros físicamente. Ver [spec de base de datos](specs/database.spec.md).
 - **Idioma (Código vs. Usuario):** El código (clases, métodos, variables, DTOs, rutas y nombres de archivo) se escribe en inglés. Los textos dirigidos al usuario final (mensajes de error, validaciones y respuestas legibles) se escriben en español de México (es-MX). La API devuelve mensajes de negocio controlados, nunca trazas de excepción.
 - **Aislamiento Modular:** Alta cohesión interna por módulo y mínimo acoplamiento transversal.
 

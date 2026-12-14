@@ -2,4 +2,8 @@
 -- El equipo responsable debe completar este archivo o adaptar el setup.
 -- Se ejecuta al inicializar un volumen de datos nuevo; no se reaplica al reiniciar.
 -- Mantener tablas, columnas, índices y restricciones en snake_case.
+-- Toda tabla incluye: created_by, created_at, updated_by, updated_at,
+-- deleted_by, deleted_at y status (boolean, true = activo).
+-- Eliminación siempre lógica; nunca DELETE ni ON DELETE CASCADE.
+-- Ver specs/database.spec.md.
 -- Este template no crea tablas ni carga datos de negocio.

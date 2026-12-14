@@ -67,6 +67,7 @@ Para ejecutar sin Docker, consultar los `.env.example` de backend/frontend. La e
 - [Sistema de diseño](frontend/DESIGN.md) y [componentes compartidos](frontend/src/shared/components/specs/components.spec.md).
 - [Layout persistente](frontend/src/app/layouts/mainLayout.spec.md), [tema](frontend/src/shared/composables/useTheme.spec.md), [inicio](frontend/src/modules/home/specs/home.spec.md) y [página 404](frontend/src/shared/views/specs/notFound.spec.md).
 - [Contrato Docker](specs/docker.spec.md) y [health check](specs/health.spec.md).
+- [Auditoría y eliminación lógica en base de datos](specs/database.spec.md).
 
 Aplicar SDD: actualizar la especificación correspondiente antes de modificar comportamiento o contratos. Documentar funcionalidades y criterios de aceptación en `specs/`; mantener los `AGENTS.md` centrados en patrones de diseño y reglas de desarrollo.
 

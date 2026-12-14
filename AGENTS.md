@@ -29,6 +29,7 @@ Este archivo aplica a todo el repositorio. El trabajo se coordina desde esta ra�
 - Mantener el template agnóstico: las funcionalidades de negocio pertenecen a cada proyecto derivado. No agregar dependencias de dominio como requisito del arranque base.
 - Cuando cambie una API, actualizar primero su contrato compartido y revisar DTOs backend, cliente frontend, errores y verificaciones afectados.
 - Cuando cambie persistencia, revisar conjuntamente SQL, mapeos EF Core, setup, Compose y documentación. Editar `database.sql` no migra volúmenes existentes.
+- Toda tabla debe incluir las columnas de auditoría (`created_by`, `created_at`, `updated_by`, `updated_at`, `deleted_by`, `deleted_at`, `status`) y usar siempre eliminación lógica; nunca eliminar físicamente. Seguir [specs/database.spec.md](specs/database.spec.md).
 - Escribir identificadores, archivos y rutas en inglés; objetos PostgreSQL en `snake_case`; interfaz, errores y documentación en español de México.
 - Mantener secretos, datos personales, archivos `.env`, claves TLS y respaldos fuera de Git. Usar ejemplos saneados.
 - Evitar dependencias nuevas, abstracciones o refactors que no sean necesarios para el objetivo.
